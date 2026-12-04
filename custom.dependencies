@@ -30,6 +30,6 @@
     "repository": "NoPrincessHere/proprietary_vendor_oneplus_dolby",
     "target_path": "vendor/oneplus/dolby",
     "remote": "gitlab",
-    "branch": "sixteen-qpr2"
+    "branch": "sixteen-qpr2-lunaris"
   }
 ]
