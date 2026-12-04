@@ -27,6 +27,7 @@ prebuilt_etc {
 prebuilt_etc {
     name: "init.oplus.hw.recovery.rc",
     src: "init.oplus.hw.rc",
+    filename_from_src: true,
     sub_dir: "init",
     recovery: true,
 }
