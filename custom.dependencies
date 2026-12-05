@@ -1,13 +1,13 @@
 [
   {
-    "repository": "PixelOS-AOSP/android_hardware_oplus",
+    "repository": "ShivaOPP/android_hardware_oplus",
     "target_path": "hardware/oplus",
-    "branch": "sixteen-qpr2-lunaris"
+    "branch": "lunaris-16"
   },
   {
-    "repository": "PixelOS-Devices/android_kernel_oneplus_sm8350",
+    "repository": "ShivaOPP/android_kernel_oneplus_sm8350",
     "target_path": "kernel/oneplus/sm8350",
-    "branch": "sixteen-qpr2-lunaris"
+    "branch": "lunaris-16"
   },
   {
     "repository": "LineageOS/android_hardware_pixelworks_interfaces",
@@ -15,21 +15,18 @@
     "branch": "lineage-23.2"
   },
   {
-    "repository": "NoPrincessHere/proprietary_vendor_oneplus_sm8350-common",
+    "repository": "ShivaOPP/proprietary_vendor_oneplus_sm8350-common",
     "target_path": "vendor/oneplus/sm8350-common",
-    "remote": "gitlab",
-    "branch": "sixteen-qpr2-lunaris"
+    "branch": "lunaris-16"
   },
   {
-    "repository": "NoPrincessHere/proprietary_vendor_oplus_camera",
+    "repository": "ShivaOPP/proprietary_vendor_oplus_camera",
     "target_path": "vendor/oplus/camera",
-    "remote": "gitlab",
-    "branch": "sixteen-qpr2-lunaris"
+    "branch": "lunaris-16"
   },
   {
-    "repository": "NoPrincessHere/proprietary_vendor_oneplus_dolby",
+    "repository": "ShivaOPP/proprietary_vendor_oneplus_dolby",
     "target_path": "vendor/oneplus/dolby",
-    "remote": "gitlab",
-    "branch": "sixteen-qpr2-lunaris"
+    "branch": "lunaris-16"
   }
 ]
