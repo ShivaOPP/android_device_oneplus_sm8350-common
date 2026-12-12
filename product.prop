@@ -8,5 +8,8 @@ ro.af.client_heap_size_kbyte=7168
 # eBPF
 ro.bpf.kver_override=5.10.239
 
+# Graphics
+debug.graphics.game_default_frame_rate.disabled=true
+
 # GMS
 ro.opa.device_model_id=ga-oplus-skill-os121-211011
